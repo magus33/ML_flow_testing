@@ -1,0 +1,19 @@
+# MLflow local tracking artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (keep real datasets out of git; document source in README instead)
+data/*.csv
+data/*.parquet
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
